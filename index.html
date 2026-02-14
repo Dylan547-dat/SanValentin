@@ -1,0 +1,64 @@
+
+		<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Mi Amor ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Para la niña de mis ojos 💖</h1>
+        <h2>Mi amor por ti comenzó hace...</h2>
+        <p id="contador"></p>
+
+        <div class="corazon">❤️</div>
+       <div class="arbol">
+    <div class="hojas">
+        <div>❤️</div>
+        <div>❤️ ❤️ ❤️</div>
+        <div>❤️ ❤️ ❤️ ❤️ ❤️</div>
+        <div>❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️</div>
+    </div>
+    <div class="tronco"></div>
+</div>
+
+        <button onclick="mostrarMensaje()">Haz clic aquí 💌</button>
+        <p id="mensaje"></p>
+
+    </div>
+
+    <!-- Música -->
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+<script>
+    const fechaInicio = new Date("2024-02-02 00:00:00").getTime(); 
+
+    setInterval(function(){
+        const ahora = new Date().getTime();
+        const diferencia = ahora - fechaInicio;
+
+        const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+        const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+        const segundos = Math.floor((diferencia / 1000) % 60);
+
+        document.getElementById("contador").innerHTML =
+            dias + " días " +
+            horas + " horas " +
+            minutos + " minutos " +
+            segundos + " segundos";
+    }, 1000);
+
+    function mostrarMensaje(){
+        document.getElementById("mensaje").innerHTML =
+        "Eres lo mejor que me ha pasado ❤️ Gracias por estar conmigo.";
+    }
+</script>
+
+</body>
+</html>
